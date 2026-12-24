@@ -1,7 +1,7 @@
 {
   "name": "koishi-plugin-sponsor",
   "description": "Koishi 赞助插件，支持展示赞助二维码和赞助排行榜，管理员可在控制台维护二维码与赞助记录",
-  "version": "0.0.3",
+  "version": "0.0.4",
   "main": "lib/index.js",
   "typings": "lib/index.d.ts",
   "files": [
